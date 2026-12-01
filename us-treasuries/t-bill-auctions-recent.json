@@ -137,9 +137,9 @@
     "auctionMonth": "11",
     "auctionDay": "23",
     "issue": "13-week",
-    "term": "91-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "term": "90-day",
+    "investRate": "4.283",
+    "price": "98.955000",
     "maturityDate": "20270225"
   },
   {
@@ -148,9 +148,9 @@
     "auctionMonth": "11",
     "auctionDay": "23",
     "issue": "26-week",
-    "term": "182-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "term": "181-day",
+    "investRate": "4.498",
+    "price": "97.817944",
     "maturityDate": "20270527"
   },
   {
@@ -160,8 +160,8 @@
     "auctionDay": "24",
     "issue": "6-week",
     "term": "42-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.161",
+    "price": "99.534764",
     "maturityDate": "20270107"
   },
   {
@@ -171,9 +171,9 @@
     "auctionDay": "24",
     "issue": "52-week",
     "term": "364-day",
-    "investRate": "TBD",
-    "price": "TBD",
-    "maturityDate": "20271125"
+    "investRate": "4.578",
+    "price": "95.586500",
+    "maturityDate": "20271126"
   },
   {
     "_id": 17202647,
@@ -182,30 +182,30 @@
     "auctionDay": "25",
     "issue": "17-week",
     "term": "119-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.370",
+    "price": "98.595139",
     "maturityDate": "20270330"
   },
   {
     "_id": 4202647,
     "auctionYear": "2026",
     "auctionMonth": "11",
-    "auctionDay": "26",
+    "auctionDay": "25",
     "issue": "4-week",
     "term": "28-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.186",
+    "price": "99.679944",
     "maturityDate": "20261229"
   },
   {
     "_id": 8202647,
     "auctionYear": "2026",
     "auctionMonth": "11",
-    "auctionDay": "26",
+    "auctionDay": "25",
     "issue": "8-week",
     "term": "56-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.204",
+    "price": "99.359111",
     "maturityDate": "20270126"
   },
   {
@@ -215,8 +215,8 @@
     "auctionDay": "30",
     "issue": "13-week",
     "term": "91-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.325",
+    "price": "98.933278",
     "maturityDate": "20270304"
   },
   {
@@ -226,8 +226,8 @@
     "auctionDay": "30",
     "issue": "26-week",
     "term": "182-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.531",
+    "price": "97.790722",
     "maturityDate": "20270603"
   },
   {
