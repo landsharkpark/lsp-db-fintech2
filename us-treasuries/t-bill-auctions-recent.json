@@ -490,8 +490,8 @@
     "auctionDay": "28",
     "issue": "13-week",
     "term": "91-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.475",
+    "price": "98.896625",
     "maturityDate": "20270401"
   },
   {
@@ -501,8 +501,8 @@
     "auctionDay": "28",
     "issue": "26-week",
     "term": "182-day",
-    "investRate": "TBD",
-    "price": "TBD",
+    "investRate": "4.679",
+    "price": "97.719944",
     "maturityDate": "20270701"
   },
   {
@@ -615,6 +615,72 @@
     "price": "TBD",
     "maturityDate": "20270309"
   },
+  {
+    "_id": 13202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "11",
+    "issue": "13-week",
+    "term": "91-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270415"
+  },
+  {
+    "_id": 26202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "11",
+    "issue": "26-week",
+    "term": "182-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270715"
+  },
+  {
+    "_id": 6202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "12",
+    "issue": "6-week",
+    "term": "42-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270225"
+  },
+  {
+    "_id": 17202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "13",
+    "issue": "17-week",
+    "term": "119-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270518"
+  },
+  {
+    "_id": 4202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "14",
+    "issue": "4-week",
+    "term": "28-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270216"
+  },
+  {
+    "_id": 8202702,
+    "auctionYear": "2027",
+    "auctionMonth": "01",
+    "auctionDay": "14",
+    "issue": "8-week",
+    "term": "56-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20270316"
+  },
 
   {
     "_id": 522027301,
@@ -626,6 +692,39 @@
     "investRate": "TBD",
     "price": "TBD",
     "maturityDate": "20280120"
+  },
+  {
+    "_id": 522027302,
+    "auctionYear": "2027",
+    "auctionMonth": "02",
+    "auctionDay": "16",
+    "issue": "52-week",
+    "term": "364-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20280217"
+  },
+  {
+    "_id": 522027303,
+    "auctionYear": "2027",
+    "auctionMonth": "03",
+    "auctionDay": "16",
+    "issue": "52-week",
+    "term": "364-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20280317"
+  },
+  {
+    "_id": 522027304,
+    "auctionYear": "2027",
+    "auctionMonth": "04",
+    "auctionDay": "20",
+    "issue": "52-week",
+    "term": "364-day",
+    "investRate": "TBD",
+    "price": "TBD",
+    "maturityDate": "20280421"
   }
 
 
